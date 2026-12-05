@@ -56,3 +56,8 @@ Open `index.html` to interact with the web prototype, or open the `swift` folder
 - **Metastatic Cascade Analysis** — Identifiability limits of stage-specific control in a calibrated stochastic model (1.21-million-run study with dose-response, onset-timing, and explicit study-design limitations): https://github.com/caitlynrandels-del/metastatic-cascade-analysis
 
 See also the main [Oroboro](https://github.com/caitlynrandels-del/Oroboro) repository.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
